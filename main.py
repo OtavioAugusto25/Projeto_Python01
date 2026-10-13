@@ -16,7 +16,8 @@ def exibir_opcoes():
     print("1. Cadastrar restaurante")
     print("2. Listar restaurantes")
     print("3. Alternar restaurante")
-    print("4. Sair\n")
+    print("4. Buscar restaurante")
+    print("5. Sair\n")
 
 
 def escolher_opcao():
@@ -31,11 +32,14 @@ def escolher_opcao():
         elif opcao_escolhida == 3:
             alternar_estado_do_restaurante()
         elif opcao_escolhida == 4:
+            buscar_restaurante()
+        elif opcao_escolhida == 5:
             finalizar_app()
         else:
             opcao_invalida()
     except:
-        opcao_invalida()
+        print("opção inválida.")
+        voltar_ao_menu_principal()
 
 
 def finalizar_app():
@@ -52,6 +56,24 @@ def exibir_subtitulo(texto):
     print(texto)
     print(linha)
     print()
+
+
+def buscar_restaurante():
+    os.system("cls")
+    exibir_subtitulo("Buscar por restaurantes")
+    nome_busca = input("Digite o nome do restaurante: ")
+    restaurante_encontrado = False
+
+    for restaurante in restaurantes:
+        if nome_busca.strip().lower() == restaurante["nome"].strip().lower():
+            categoria = restaurante["categoria"]
+            ativo = "Ativado" if restaurante["ativo"] else "Desativado"
+            restaurante_encontrado = True
+            print(f"Restaurante encontrado: {nome_busca} | {categoria} | {ativo} ")
+            break
+    else:
+        print("Restaurante não encontrado")
+    voltar_ao_menu_principal()
 
 
 def cadastrar_novo_restaurante():
@@ -134,7 +156,7 @@ def opcao_invalida():
 
 
 def voltar_ao_menu_principal():
-    input("\nPressione uma tecla para voltar ao menu principal")
+    input("\nPressione qualquer tecla para voltar ao menu principal")
     main()
 
 

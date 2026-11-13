@@ -1,20 +1,20 @@
-# 🍔 Projeto Python — Fast Food & Delivery
+#  Projeto Python — Fast Food & Delivery
 
 Projeto desenvolvido durante meus estudos de **Python** na **Alura**, com o objetivo de praticar os principais conceitos da linguagem através da criação de uma aplicação que simula uma plataforma de **fast food/delivery**, inspirada em aplicativos como o iFood.
 
-## 🚧 Status do projeto
+##  Status do projeto
 
 **Em desenvolvimento**
 
 O projeto ainda está sendo desenvolvido e novas funcionalidades serão adicionadas conforme avanço nos estudos de Python.
 
-## 🐍 Tecnologias utilizadas
+##  Tecnologias utilizadas
 
 * Python
 * Visual Studio Code
 * Git e GitHub
 
-## 📌 Sobre o projeto
+##  Sobre o projeto
 
 A aplicação simula uma plataforma de delivery de alimentos, permitindo trabalhar com diferentes opções de restaurantes e interações através de um menu.
 
@@ -30,15 +30,15 @@ Durante o desenvolvimento, são praticados conceitos fundamentais de Python, com
 * Entrada e saída de informações
 * Organização do código
 
-## 🎯 Objetivo
+##  Objetivo
 
 O principal objetivo deste projeto é colocar em prática os conhecimentos adquiridos durante meus estudos de Python e desenvolver uma base sólida para projetos maiores no futuro.
 
-## 📚 Estudos
+##  Estudos
 
 Projeto desenvolvido como parte dos meus estudos de **Python na Alura**.
 
-## 👨‍💻 Autor
+##  Autor
 
 **Otavio Augusto**
 
@@ -46,7 +46,7 @@ Estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor em formaçã
 
 ---
 
-### 🔎 Busca de restaurantes
+###  Busca de restaurantes
 
 - Implementação de busca de restaurantes pelo nome.
 - Comparação sem diferenciar letras maiúsculas e minúsculas.

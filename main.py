@@ -105,7 +105,7 @@ def buscar_restaurante():
             ativo = "Ativado" if restaurante["ativo"] else "Desativado"
             restaurante_encontrado = True
             print(
-                f"Restaurante encontrado: {nome_busca} | {categoria} | {ativo} | {media}"
+                f"Restaurante: {nome_busca} | Categoria: {categoria} | Status: {ativo} | Média de avaliações: {media}"
             )
             break
     else:
@@ -211,8 +211,12 @@ def opcao_invalida():
 
 
 def voltar_ao_menu_principal():
-    input("\nPressione qualquer tecla para voltar ao menu principal")
-    main()
+    voltar_menu = input("\nPressione 1 para voltar ao menu inicial: ")
+
+    if voltar_menu == "1":
+        main()
+    else:
+        opcao_invalida()
 
 
 def main():
